@@ -1,0 +1,20 @@
+[project]
+name = "make-dotslash"
+version = "0.1.0"
+description = "Construct dotslash descriptors."
+readme = "README.md"
+authors = [
+    { name = "Zsolt Dollenstein", email = "zsol.zsol@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "msgspec>=0.19.0",
+    "typer>=0.20.0",
+]
+
+[project.scripts]
+make-dotslash = "make_dotslash:invoke_main"
+
+[build-system]
+requires = ["uv_build>=0.9.10,<0.10.0"]
+build-backend = "uv_build"
